@@ -1,0 +1,10 @@
+Options -Indexes
+
+<FilesMatch "\.(sql|md)$">
+    Deny from all
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^uploads/ - [F]
+</IfModule>
